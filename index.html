@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GROWTH | Brand, website and payments for early-stage startups</title>
+  <meta name="description" content="GROWTH builds the brand, website and payment setup that turn your followers into paying customers. Start with a ₦25,000 kit.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' fill='%230A0A0A' stroke='%2387E91C' stroke-width='2'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.is-reset .card{opacity:1;transform:none}.card-split{opacity:1;transform:none}</style></noscript>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="GROWTH, back to top">GROWTH</a>
+
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#shelves">Services</a></li>
+          <li><a href="#starter-kit">Starter Kit</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#checkup">Free check-up</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="bg-grid"></span>
+        <span class="blob blob-mix"></span>
+        <span class="blob blob-orange"></span>
+        <span class="blob blob-green"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Look like a real business. Get paid like one.</h1>
+          <p class="lead">GROWTH builds the brand, website and payment setup that turn your followers into customers. Start with a ₦25,000 kit, and we earn 3% only when you sell.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#checkup">Start free check-up</a>
+            <a class="btn btn-ghost" href="#starter-kit">See the ₦25,000 Starter Kit</a>
+          </div>
+          <p class="hero-note">The check-up is free and takes about two minutes. Prefer to chat? <a class="text-link" href="https://wa.me/2349164079337?text=Hi%20GROWTH%2C%20I%27d%20like%20a%20free%20check-up." target="_blank" rel="noopener">Message us on WhatsApp</a>.</p>
+
+          <!-- MOCK CLIENTS: replace the names below with your real clients (or swap each <li> for a logo image) -->
+          <div class="proof">
+            <p class="proof-label">Brands we’ve built for</p>
+            <ul class="proof-list">
+              <li class="w1">Zuri Store</li>
+              <li class="w2">Kora Foods</li>
+              <li class="w3">Lumo Health</li>
+              <li class="w4">Ayo Learn</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="scene is-reset" role="img" aria-label="Animated example: a customer pays ₦100,000 at checkout, the payment succeeds, and it splits automatically with ₦97,000 going to you and ₦3,000 to GROWTH.">
+
+            <div class="layer layer-sales" aria-hidden="true">
+              <div class="card card-sales">
+                <p class="card-label">Your earnings this week</p>
+                <p class="sales-total" data-count="sales">₦204,000</p>
+                <div class="chart">
+                  <span class="col col-past" style="--h:25%;--i:0"><i></i></span>
+                  <span class="col col-past" style="--h:32%;--i:1"><i></i></span>
+                  <span class="col col-past" style="--h:29%;--i:2"><i></i></span>
+                  <span class="col col-past" style="--h:40%;--i:3"><i></i></span>
+                  <span class="col col-past" style="--h:45%;--i:4"><i></i></span>
+                  <span class="col col-past" style="--h:39%;--i:5"><i></i></span>
+                  <span class="col col-today" style="--h:100%"><i></i></span>
+                </div>
+                <div class="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span class="day-today">S</span></div>
+              </div>
+            </div>
+
+            <div class="layer layer-checkout" aria-hidden="true">
+              <div class="card card-checkout">
+                <div class="co-top"><span class="co-merchant">Zuri Store</span><span class="card-label">Checkout</span></div>
+                <p class="card-label co-name">Handmade leather bag</p>
+                <p class="co-price">₦100,000</p>
+                <div class="co-pay">
+                  <span class="lbl-pay">Pay ₦100,000</span>
+                  <span class="lbl-load"><i class="spinner"></i>Processing</span>
+                  <span class="lbl-ok"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5l3.5 3.5L14 6"/></svg>Payment successful</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="layer layer-split" aria-hidden="true">
+              <div class="card card-split">
+                <div class="sp-head"><span class="card-label">Payment split</span><span class="card-label">₦100,000</span></div>
+                <div class="bar"><span class="bar-you"></span><span class="bar-gr"></span></div>
+                <div class="sp-row"><i class="sp-dot"></i><span>You</span><span class="sp-pct">97%</span><span class="sp-val" data-count="you">₦0</span></div>
+                <div class="sp-row sp-row-gr"><i class="sp-dot"></i><span>GROWTH</span><span class="sp-pct">3%</span><span class="sp-val" data-count="gr">₦0</span></div>
+              </div>
+            </div>
+
+          </div>
+          <p class="scene-note">Illustration with example amounts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE PROBLEM -->
+    <section class="problem" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <h2 id="problem-title">Great products lose sales to better-looking ones.</h2>
+
+        <div class="problem-grid">
+          <article class="pcard" data-scene="look">
+            <div class="stage" aria-hidden="true"><div class="stage-in">
+              <div class="post">
+                <div class="post-head"><i class="post-av"></i><span class="post-name">zuri.store</span></div>
+                <div class="post-img"></div>
+                <p class="post-title"><span class="t-plain">Handmade leather bag</span><span class="t-fx">Handmade leather bag</span></p>
+                <p class="post-desc">Available in 3 colours</p>
+                <div class="post-row"><span class="post-price">₦12,000</span><span class="post-buy">Buy now</span></div>
+                <span class="scan"></span>
+              </div>
+            </div></div>
+            <h3>The homemade look</h3>
+            <p>You built a strong product, but your brand makes it look like a side hustle. Customers hesitate to pay full price.</p>
+          </article>
+
+          <article class="pcard" data-scene="leak">
+            <div class="stage" aria-hidden="true"><div class="stage-in">
+              <div class="phone">
+                <div class="ph-head"><span>Inbox</span><span class="ph-chip"><span class="chip-label">Leads lost</span><b class="chip-n">0</b></span></div>
+                <div class="msg" style="--i:0"><i class="msg-dot"></i><span>How much?</span><i class="tick">✓</i></div>
+                <div class="msg" style="--i:1"><i class="msg-dot"></i><span>Price pls</span><i class="tick">✓</i></div>
+                <div class="msg" style="--i:2"><i class="msg-dot"></i><span>Is this available?</span><i class="tick">✓</i></div>
+                <div class="msg" style="--i:3"><i class="msg-dot"></i><span>Do you deliver?</span><i class="tick">✓</i></div>
+                <div class="ph-wa">WhatsApp funnel on</div>
+              </div>
+            </div></div>
+            <h3>The lead leak</h3>
+            <p>People like your posts, but nothing captures them. Without a system on WhatsApp, interested buyers drift away.</p>
+          </article>
+
+          <article class="pcard" data-scene="cash">
+            <div class="stage" aria-hidden="true"><div class="stage-in">
+              <div class="cash">
+                <div class="bal">
+                  <p class="bal-label">Business balance</p>
+                  <p class="bal-amt" data-bal>₦3,200,000</p>
+                  <div class="track"><i class="fill" data-fill></i></div>
+                </div>
+                <div class="inv"><span>Agency fee</span><b>₦3,000,000</b></div>
+                <div class="kit">
+                  <div class="kit-row"><span>✓ Starter Kit</span><b>₦25,000</b></div>
+                  <span class="kit-tag">3% only when you sell</span>
+                </div>
+                <p class="eg">Example amounts</p>
+              </div>
+            </div></div>
+            <h3>The cash flow trap</h3>
+            <p>Agencies ask for thousands upfront, money your business needs to run. Most founders can’t pay, so they go without.</p>
+          </article>
+        </div>
+
+        <div class="problem-close">
+          <p>GROWTH fixes all three.</p>
+          <a class="btn btn-dark" href="#shelves">See what we build</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THE STORE -->
+    <section class="store" aria-labelledby="store-title">
+      <div class="container">
+        <h2 id="store-title">Two ways to start. Pick the one that fits your cash.</h2>
+
+        <article class="sk" id="starter-kit">
+          <div class="sk-copy">
+            <p class="sk-tag">For founders with no budget</p>
+            <h3>The ₦25,000 Starter Kit</h3>
+            <p class="sk-lead">Your brand, website and payment setup, built for a one-time ₦25,000. After that, we take 3% of each sale that goes through your payment setup. We only win when you win.</p>
+            <div class="sk-actions">
+              <a class="btn btn-primary" href="#checkup">Start with the Starter Kit</a>
+              <a class="text-link" href="#three-percent">How the 3% works</a>
+            </div>
+          </div>
+          <div class="sk-side">
+            <ul class="sk-list">
+              <li>Logo and brand kit</li>
+              <li>One-page sales website</li>
+              <li>WhatsApp order funnel</li>
+              <li>Paystack payments with automatic split</li>
+            </ul>
+            <p class="sk-price"><b>₦25,000</b> one-time <span class="sk-3">+ 3% of each sale</span></p>
+          </div>
+        </article>
+
+        <div class="shelves-head" id="shelves">
+          <h3>Need just one thing? Buy it off the shelf.</h3>
+          <p>Pay once for the single service you need. No revenue share.</p>
+        </div>
+
+        <!-- MOCK PRICES AND DETAILS: replace the amounts, descriptions and bullet points below with your real ones -->
+        <div class="shelf-grid">
+
+          <article class="shelf" data-scene="brand">
+            <div class="sv" aria-hidden="true"><span class="sv-tag">Design</span><div class="sv-in">
+              <div class="b-card"></div><div class="b-post"></div><div class="b-logo">Z</div>
+              <span class="b-aa">Aa</span>
+              <div class="b-sw"><i style="--i:0;background:#87E91C"></i><i style="--i:1;background:#F5A623"></i><i style="--i:2;background:#0A0A0A"></i><i style="--i:3;background:#FFFFFF"></i><i style="--i:4;background:#6B6B6B"></i></div>
+            </div></div>
+            <div class="shelf-body">
+              <h4>Brand graphics</h4>
+              <p>A look that makes you seem established from day one.</p>
+              <ul class="shelf-list"><li>Logo and colour palette</li><li>Social media templates</li><li>Simple brand guide</li></ul>
+              <p class="shelf-price"><span>From</span> ₦50,000</p>
+              <button class="btn btn-dark" type="button" data-open="brand">Get brand graphics</button>
+            </div>
+          </article>
+
+          <article class="shelf" data-scene="web">
+            <div class="sv" aria-hidden="true"><span class="sv-tag">Build</span><div class="sv-in">
+              <div class="w-win">
+                <i class="w-d" style="left:9px"></i><i class="w-d" style="left:18px"></i><i class="w-d" style="left:27px"></i>
+                <i class="w-line" style="--i:0;left:12px;top:26px;width:38px;--h:5px"></i>
+                <i class="w-line" style="--i:1;right:12px;top:26px;width:46px;--h:5px"></i>
+                <i class="w-line w-hd" style="--i:2;left:12px;top:46px;width:92px;--h:8px"></i>
+                <i class="w-line w-hd" style="--i:3;left:12px;top:60px;width:70px;--h:8px"></i>
+                <i class="w-line" style="--i:4;left:12px;top:76px;width:60px;--h:5px"></i>
+                <i class="w-img"></i>
+                <span class="w-btn">Buy</span>
+                <svg class="w-cur" viewBox="0 0 14 14"><path d="M1 1l11 4.5-4.6 1.6L5.8 12z" fill="#fff" stroke="#0A0A0A" stroke-width="1"/></svg>
+                <span class="w-toast">New order</span>
+              </div>
+            </div></div>
+            <div class="shelf-body">
+              <h4>Sales-driven website</h4>
+              <p>A fast, custom-coded site built to turn visitors into buyers.</p>
+              <ul class="shelf-list"><li>Custom code, no templates</li><li>Mobile-first, quick to load</li><li>Order and enquiry buttons</li></ul>
+              <p class="shelf-price"><span>From</span> ₦150,000</p>
+              <button class="btn btn-dark" type="button" data-open="web">Get a website</button>
+            </div>
+          </article>
+
+          <article class="shelf" data-scene="chat">
+            <div class="sv" aria-hidden="true"><span class="sv-tag">Capture</span><div class="sv-in">
+              <div class="c-thread">
+                <div class="c-b c-in">Hi, is the bag available?</div>
+                <div class="c-swap">
+                  <div class="c-typing"><i></i><i></i><i></i></div>
+                  <div class="c-b c-out">Yes! Here’s your payment link.</div>
+                </div>
+                <div class="c-b c-in c-paid">Paid ₦12,000 ✓</div>
+                <span class="c-chip">✓ Order confirmed</span>
+              </div>
+            </div></div>
+            <div class="shelf-body">
+              <h4>WhatsApp funnel</h4>
+              <p>Turn followers into WhatsApp chats, and chats into orders.</p>
+              <ul class="shelf-list"><li>Lead capture from your posts</li><li>Instant auto-reply</li><li>Order handoff to you</li></ul>
+              <p class="shelf-price"><span>From</span> ₦40,000</p>
+              <button class="btn btn-dark" type="button" data-open="chat">Get a funnel</button>
+            </div>
+          </article>
+
+          <article class="shelf" data-scene="pay">
+            <div class="sv" aria-hidden="true"><span class="sv-tag">Collect</span><div class="sv-in">
+              <div class="p-sheet">
+                <div class="p-tabs"><span class="on">Paystack</span><span>Flutterwave</span></div>
+                <p class="p-amt">₦12,000</p>
+                <div class="p-btn"><span class="p-l1">Pay now</span><span class="p-l2">✓ Paid</span></div>
+                <span class="p-toast">₦12,000 received</span>
+              </div>
+            </div></div>
+            <div class="shelf-body">
+              <h4>Payment gateway setup</h4>
+              <p>Get paid online, the right way, from the first sale.</p>
+              <ul class="shelf-list"><li>Paystack or Flutterwave</li><li>Tested from start to finish</li><li>Clear success and failure screens</li></ul>
+              <p class="shelf-price"><span>From</span> ₦60,000</p>
+              <button class="btn btn-dark" type="button" data-open="pay">Get payments set up</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. HOW THE 3% WORKS -->
+    <section class="three" id="three-percent" aria-labelledby="three-title">
+      <div class="container three-grid">
+        <div class="three-copy">
+          <h2 id="three-title">The 3%, explained in plain words.</h2>
+
+          <!-- MOCK TERMS: confirm every line below matches what you will actually offer, and have a lawyer check the written agreement -->
+          <dl class="terms">
+            <div class="term">
+              <dt>What it is</dt>
+              <dd>3% of each sale that goes through your payment setup, taken automatically when your customer pays. Sales that don’t go through it aren’t charged.</dd>
+            </div>
+            <div class="term">
+              <dt>What it covers</dt>
+              <dd>Hosting, upkeep, fixes and support for what we built. The ₦25,000 pays for the build, and the 3% keeps it running.</dd>
+            </div>
+            <div class="term">
+              <dt>When it costs nothing</dt>
+              <dd>No sales, no fee. If a month is slow, your bill for that month is zero.</dd>
+            </div>
+            <div class="term">
+              <dt>If you want to stop</dt>
+              <dd>You can end the 3% at any time by paying the standard price of what we built, minus everything you’ve already paid us. After that it’s yours to keep.</dd>
+            </div>
+          </dl>
+
+          <a class="btn btn-dark" href="#checkup">Start with the Starter Kit</a>
+        </div>
+
+        <div class="calc">
+          <p class="calc-label">If you sell this much in a month</p>
+          <p class="calc-sales" data-sales>₦1,000,000</p>
+          <input class="range" type="range" min="100000" max="10000000" step="50000" value="1000000" aria-label="Monthly sales in naira">
+          <div class="calc-bar" aria-hidden="true"><span class="cb-you"></span><span class="cb-fee"></span></div>
+          <div class="calc-row"><span>You keep</span><b class="calc-keep" data-keep>₦970,000</b></div>
+          <div class="calc-row"><span>GROWTH <span class="calc-pct">3%</span></span><b class="calc-fee" data-fee>₦30,000</b></div>
+          <p class="calc-note">Example only. Your real fee is always 3% of whatever you actually sell.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WORK GALLERY -->
+    <section class="work-sec" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <h2 id="work-title">Work that makes startups look ready.</h2>
+        <p class="work-sub">A few of the brands, sites and launches we have put together.</p>
+      </div>
+
+      <!-- MOCK WORK: each card below is a placeholder made with CSS.
+           To use a real project, replace the <div class="art ..."> inside a card with
+           <img class="art" src="images/your-file.jpg" alt="Describe the project" loading="lazy">
+           and change the name and tag in the caption. Only show clients who agreed. -->
+      <div class="rows">
+        <div class="row">
+            <figure class="work" style="--r:-4deg;--y:10px">
+              <div class="art a1"><b>K</b></div>
+              <figcaption><span>Kora Foods</span><em>Brand</em></figcaption>
+            </figure>
+            <figure class="work" style="--r:3deg;--y:-8px">
+              <div class="art a2"></div>
+              <figcaption><span>Lumo Health</span><em>Website</em></figcaption>
+            </figure>
+            <figure class="work" style="--r:-2deg;--y:14px">
+              <div class="art a3"><b>Fresh<br>drop</b></div>
+              <figcaption><span>Kora Foods</span><em>Social</em></figcaption>
+            </figure>
+            <figure class="work" style="--r:4deg;--y:-6px">
+              <div class="art a4"><b>LUMO</b></div>
+              <figcaption><span>Lumo Health</span><em>Logo</em></figcaption>
+            </figure>
+        </div>
+        <div class="row row-r">
+            <figure class="work" style="--r:3deg;--y:-6px">
+              <div class="art a5"><i class="ph"></i></div>
+              <figcaption><span>Zuri Store</span><em>Store design</em></figcaption>
+            </figure>
+            <figure class="work" style="--r:-4deg;--y:12px">
+              <div class="art a6"><i></i><i></i></div>
+              <figcaption><span>Ayo Learn</span><em>Brand cards</em></figcaption>
+            </figure>
+            <figure class="work" style="--r:2deg;--y:-10px">
+              <div class="art a7"><i class="c"></i></div>
+              <figcaption><span>Ayo Learn</span><em>Campaign</em></figcaption>
+            </figure>
+            <figure class="work" style="--r:-3deg;--y:8px">
+              <div class="art a8"></div>
+              <figcaption><span>Zuri Store</span><em>Dashboard</em></figcaption>
+            </figure>
+        </div>
+      </div>
+
+      <div class="container work-cta">
+        <a class="btn btn-primary" href="#checkup">Get yours started</a>
+      </div>
+    </section>
+
+    <!-- 7. HOW IT WORKS -->
+    <section class="how" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title">From confused to live in three steps.</h2>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-rail"><span class="step-num">1</span><span class="step-line"><i></i></span></div>
+            <div class="step-body">
+              <h3>Take the free Growth Check-up</h3>
+              <p>Answer a few quick questions about your business and where you sell today. It costs nothing and you don’t need a plan.</p>
+              <ul class="pills"><li>5 quick questions</li><li>About 2 minutes</li><li>Free</li></ul>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-rail"><span class="step-num">2</span><span class="step-line"><i></i></span></div>
+            <div class="step-body">
+              <h3>Get your custom bundle</h3>
+              <p>We turn your answers into a bundle that fits your goals and your budget: the Starter Kit, or the individual services you actually need.</p>
+              <ul class="pills"><li>Starter Kit or off the shelf</li><li>Fits your budget</li></ul>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-rail"><span class="step-num">3</span></div>
+            <div class="step-body">
+              <h3>We build it, you launch</h3>
+              <p>You get a clear timeline before we start and updates along the way. Then you go live with a brand and a store that can take payments.</p>
+              <!-- MOCK TIMELINES: replace with the delivery times you can really keep -->
+              <ul class="pills"><li>Brand graphics: 3 days</li><li>Website: 7 days</li><li>Payments: 2 days</li></ul>
+            </div>
+          </li>
+        </ol>
+
+        <div class="how-cta"><a class="btn btn-dark" href="#checkup">Start your free check-up</a></div>
+      </div>
+    </section>
+
+    <!-- 8. FREE GROWTH CHECK-UP (paste a link, get a scan and report) -->
+    <section class="checkup" id="checkup" aria-labelledby="cu-title">
+      <div class="container">
+        <div class="cu-head">
+          <h2 id="cu-title">Free Growth Check-up</h2>
+          <p class="cu-lead">Paste your website or Instagram link. We’ll scan it and show you what is holding your sales back, and what to fix first.</p>
+        </div>
+
+        <div class="cu-card">
+          <form id="cu-form" novalidate>
+            <div class="cu-input">
+              <label class="sr-only" for="cu-url">Your website or Instagram link</label>
+              <input class="in" id="cu-url" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com or instagram.com/yourhandle">
+              <button class="btn btn-primary" type="submit">Check my presence</button>
+            </div>
+            <p class="cu-error" id="cu-error" role="alert" hidden></p>
+            <p class="cu-sub"><button class="link-btn" id="cu-none" type="button">I don’t have a website or page yet</button></p>
+          </form>
+
+          <div class="scan-box" id="cu-scan" hidden>
+            <p class="scan-title">Scanning <b id="scan-url"></b></p>
+            <ul class="scan-steps" id="scan-steps"></ul>
+            <div class="scan-bar" aria-hidden="true"><i id="scan-fill"></i></div>
+          </div>
+
+          <div class="report" id="cu-report" hidden></div>
+
+          <div class="zero" id="cu-zero" hidden>
+            <h3>Start from zero with the Starter Kit</h3>
+            <p>No website or page yet? That’s exactly what the Starter Kit is for. Your brand, website and payment setup for ₦25,000, then 3% of each sale.</p>
+            <ul class="zero-list"><li>Logo and brand kit</li><li>One-page sales website</li><li>WhatsApp order funnel</li><li>Paystack payments with automatic split</li></ul>
+            <div class="zero-actions">
+              <button class="btn btn-dark" id="zero-send" type="button">Start with the Starter Kit</button>
+              <button class="link-btn" id="zero-back" type="button">Check a link instead</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next sections go here -->
+  </main>
+
+  <!-- Order dialog: opened by the Shelves buttons and the Check-up "Fix this" buttons. Packages and fields live in script.js -->
+  <dialog class="dlg" id="order-dialog" aria-labelledby="dlg-title">
+    <div class="dlg-panel">
+      <div class="dlg-head">
+        <div><p class="dlg-tag" id="dlg-tag"></p><h3 id="dlg-title"></h3></div>
+        <button class="dlg-x" type="button" aria-label="Close">×</button>
+      </div>
+      <ol class="dlg-steps" id="dlg-steps"><li>Package</li><li>Details</li><li>Sample</li><li>Confirm</li></ol>
+
+      <form id="order-form" novalidate>
+        <section class="ds" tabindex="-1">
+          <div class="dlg-work"><p class="dlg-label">Recent work</p><div class="dlg-thumbs" id="dlg-thumbs"></div></div>
+          <p class="dlg-label dlg-pick">Choose a package</p>
+          <div class="pkgs" id="pkg-list"></div>
+        </section>
+
+        <section class="ds" tabindex="-1" hidden>
+          <div id="dlg-fields"></div>
+          <div id="dlg-custom" hidden>
+            <div class="field"><label class="f-label" for="f-brief">Tell us what you need</label><textarea class="in" id="f-brief" name="brief" rows="4" required></textarea></div>
+            <fieldset class="field"><legend class="f-label">Budget range</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="budget" value="Under ₦50,000"><span>Under ₦50,000</span></label>
+                <label class="chip"><input type="radio" name="budget" value="₦50,000 to ₦150,000"><span>₦50,000 to ₦150,000</span></label>
+                <label class="chip"><input type="radio" name="budget" value="₦150,000 to ₦400,000"><span>₦150,000 to ₦400,000</span></label>
+                <label class="chip"><input type="radio" name="budget" value="Over ₦400,000"><span>Over ₦400,000</span></label>
+                <label class="chip"><input type="radio" name="budget" value="Not sure"><span>Not sure</span></label>
+              </div>
+            </fieldset>
+          </div>
+        </section>
+
+        <section class="ds" tabindex="-1" hidden>
+          <fieldset class="sample">
+            <legend>Share a working sample</legend>
+            <p class="sample-hint">Send a link to something you like, or to your current site or brand. It helps us match your taste from the start. You can skip this.</p>
+            <div class="field"><label class="f-label" for="f-sample-link">Link to a sample</label><input class="in" id="f-sample-link" name="sample_link" type="url" placeholder="https://"></div>
+            <div class="field">
+              <span class="f-label">Or add images or a PDF</span>
+              <label class="drop"><input id="f-sample-files" name="sample_files" type="file" accept="image/*,.pdf" multiple><span>Choose files (up to 3, 5 MB each)</span></label>
+              <p class="file-list" id="file-list" aria-live="polite"></p>
+            </div>
+          </fieldset>
+        </section>
+
+        <section class="ds" tabindex="-1" hidden>
+          <div class="sum" id="dlg-sum"></div>
+          <div class="two">
+            <div class="field"><label class="f-label" for="f-name">Your name</label><input class="in" id="f-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label class="f-label" for="f-wa">WhatsApp number</label><input class="in" id="f-wa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="0801 234 5678" required></div>
+          </div>
+          <div class="field"><label class="f-label" for="f-notes">Anything else we should know? (optional)</label><textarea class="in" id="f-notes" name="notes" rows="3"></textarea></div>
+          <p class="dlg-fine">We’ll continue the conversation with you on WhatsApp.</p>
+        </section>
+
+        <div class="dlg-nav">
+          <button class="btn btn-line" id="dlg-back" type="button" hidden>Back</button>
+          <button class="btn btn-dark" id="dlg-next" type="button" disabled>Continue</button>
+        </div>
+      </form>
+
+      <div class="dlg-done" hidden>
+        <h3>You’re almost done</h3>
+        <p>WhatsApp has opened with your request ready to go. Tap send there. If you chose sample files, attach them in the chat so we can see them.</p>
+        <button class="btn btn-dark" type="button" data-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
